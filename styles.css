@@ -1,0 +1,264 @@
+body{
+    margin: 0;
+    margin-top: 3px;
+    width: 1440px;
+    height: 3805px;
+    font-family: Bai Jamjuree;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.title{
+    font-size: 36px;
+    font-weight: 600;
+    color: hsl(210, 10%, 33%);
+    margin: 0;
+    margin-bottom: 21px;
+    letter-spacing: -0.6px;
+}
+.text{
+    font-size: 18px;
+    color: hsl(201, 11%, 66%);
+    margin: 0;
+    letter-spacing: 0.15px;
+    line-height: 30px;
+}
+.header-bg{
+    position: relative;
+}
+.header-logo{
+    position: absolute;
+    margin-top: 18px;
+}
+.header-images{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header-text{
+    text-align: center;
+    width: 700px;
+    /* margin-top: -54px; */
+    margin-bottom: 48px;
+}
+.header .title{
+    font-size: 46px;
+    margin-bottom: 16px;
+    letter-spacing: -0.74px;
+}
+.header .header-text{
+    margin-top: -54px;
+}
+.header .text{
+    font-size: 20px;
+}
+.download-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 150px;
+    height: 56px;
+}
+.btn{
+    color: white;
+    width: 227px;
+    height: 56px;
+    border-radius: 30px;
+    font-size: 18px;
+    padding-top: 6px;
+    letter-spacing: 0.9px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.ios{
+    background-color: hsl(171, 66%, 44%);
+    border: transparent;
+    border-bottom: hsl(171, 65%, 37%) solid 3px;
+    margin-right: 8px;
+}
+.mac{
+    background-color: hsl(233, 100%, 69%);
+    border: transparent;
+    border-bottom: hsl(233, 100%, 62%) solid 3px;
+    margin-left: 8px;
+}
+.btn:hover{
+    opacity: 0.8;
+}
+.desktop-img{
+    position: absolute;
+    left: -32px;
+    margin-top: 30px;
+}
+.desktop-items{
+    position: absolute;
+    right: 171px;
+    width: 350px;
+    margin-top: 42px;
+}
+.feature-title{
+    font-size: 24px;
+    font-weight: 600;
+    color: hsl(210, 10%, 33%);
+    margin: 0;
+    margin-top: 56px;
+    margin-bottom: 8px;
+    letter-spacing: -0.4px;
+}
+.feature-text{
+    font-size: 16px;
+    color: hsl(201, 11%, 66%);
+    margin: 0;
+    letter-spacing: 0.15px;
+    line-height: 30px;
+}
+.desktop-section{
+    height: 1010px;
+}
+.phone-container{
+    height: 924px;
+}
+.phone-container .text{
+    margin-bottom: 98px;
+}
+.phone-img{
+    position: absolute;
+    left: 270px;
+}
+.footer-container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.footer-container .title{
+    margin-bottom: 20px;
+}
+.footer-container .text{
+    margin-bottom: 27px;
+}
+.footer-features{
+    display: flex;
+    flex-direction: row;
+    column-gap: 15px;
+}
+.features-items{
+    width: 365px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    text-align: center;
+}
+.features-items .feature-title{
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+.feature-img{
+    margin-bottom: 44px;
+}
+.sponsers-icon{
+    display: flex;
+    align-items: center;
+    margin-top: 158px;
+    margin-bottom: 158px;
+    column-gap: 95px
+}
+.google-logo{
+    margin-right: 5px;
+}
+.microsoft-logo{
+    margin-bottom: 1px;
+}
+.vg-logo{
+    margin-top: 3px;
+}
+.download-section .header-text{
+    margin: 0;
+    margin-bottom: 47px;
+}
+.download-section .download-btn{
+    margin-bottom: 150px;
+}
+.about-us-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    background-color: rgb(245, 245, 245);
+    width: 1440px;
+    height: 150px;
+}
+.logo-icon{
+    width: 55px;
+    height: 55px;
+    margin-bottom: 3px;
+}
+.footer-btn{
+    display: grid;
+    grid-template-columns: 125px 125px 125px;
+    grid-template-rows: 40px 40px;
+    font-size: 18px;
+    column-gap: 65px;
+    row-gap: 2px;
+    color: hsl(210, 10%, 33%);
+    margin-right: 295px;
+    margin-bottom: 18px;
+    margin-left: 135px;
+    
+}
+.footer-btn p{
+    transition: 0.3s;
+    cursor: pointer;
+}
+.footer-btn p:hover{
+    color: hsl(171, 66%, 44%);
+}
+.social-btn{
+    width: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+.facebook-btn{
+    background-image: url(images/icon-facebook.svg);
+    mask: url(images/icon-facebook.svg);
+    width: 24px;
+    height: 24px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.facebook-btn:hover{
+    background-color: hsl(189, 100%, 34%);
+    background-blend-mode: color-dodge;
+}
+.twitter-btn{
+    background-image: url(images/icon-twitter.svg);
+    mask: url(images/icon-twitter.svg);
+    width: 24px;
+    height: 20px;
+    transition: 0.3s;
+    cursor: pointer;
+}   
+.twitter-btn:hover{
+    background-color: hsl(189, 100%, 34%);
+    background-blend-mode: color-dodge;
+}
+.instagram-btn{
+    background-image: url(images/icon-instagram.svg);
+    mask: url(images/icon-instagram.svg);
+    width: 24px;
+    height: 24px;
+    transition: 0.3s;
+    cursor: pointer;
+}   
+.instagram-btn:hover{
+    background-color: hsl(189, 100%, 34%);
+    background-blend-mode: color-dodge;
+}
